@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Meta Muse 手機實作｜社區大學 AI 應用課</title>
+<meta name="description" content="社區大學 AI 應用課（林文彬老師）：Meta Muse 手機實作，認識你的第一個 AI 代理。提示詞可一鍵複製。">
+<meta name="theme-color" content="#2b2d33">
+<meta property="og:title" content="Meta Muse 手機實作">
+<meta property="og:description" content="社區大學 AI 應用課・林文彬老師｜認識你的第一個 AI 代理">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="progress" aria-hidden="true"><div id="bar"></div></div>
+<main id="deck" data-total="22">
+<section class="slide hero" id="s1" data-title="封面" aria-label="第 1 頁：封面"><div class="wrap">
+<div class="hero-grid">
+  <div class="hero-text">
+    <h1>Meta Muse<br>手機實作</h1>
+    <p class="hero-sub">認識你的第一個 AI 代理</p>
+    <p class="lecturer">社區大學 AI 應用課・林文彬老師</p>
+    <p><a class="go" href="#2">開始上課 ›</a></p>
+    <p class="hint ui">用下方「上一頁／下一頁」、手機左右滑動，或電腦鍵盤 ← → 翻頁。</p>
+  </div>
+  <figure class="photo hp-single"><img src="assets/img/s01-cover.jpg" alt="社區教室裡長輩們拿著手機互相討論（AI 生成真人寫實照片）" decoding="async" style="aspect-ratio:3/4;object-position:50% 30%;"><figcaption class="ui">AI 生成示意照片，不是 Muse 的實際畫面</figcaption></figure>
+</div><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>開場（約 2 分鐘）：歡迎大家來到社區大學 AI 應用課，我是林文彬老師。</p><p>今天的主角是 Meta 推出的個人 AI 代理「Muse」，已在 2026 年 12 月 10 日於台灣上線。</p><p>今天全程用自己的手機實際操作，不用背名詞，跟著做就會。</p><p>提醒：投影片照片為示意照片，不是 Muse 的實際畫面。</p><p>來源：Meta 新聞稿 https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/</p><p>來源：中央社 https://www.cna.com.tw/news/ait/202612100045.aspx</p></details></div></section>
+<section class="slide " id="s2" data-title="課程流程" aria-label="第 2 頁：課程流程"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">2</span><h2>課程流程</h2></header>
+<p class="lede">全程約 90 分鐘。請拿出自己的手機，跟著老師一步一步做。</p>
+<div class="bands">
+  <div class="band b-o"><div class="bh"><b>第一段</b><span>25 分</span></div><ul class="chk"><li>認識 AI 代理</li><li>Muse 下載登入</li></ul></div>
+  <div class="band b-y"><div class="bh"><b>第二段</b><span>50 分</span></div><ul class="chk"><li>外送訂餐 15 分</li><li>美股盤前 15 分</li><li>Gmail 20 分</li></ul></div>
+  <div class="band b-b"><div class="bh"><b>第三段</b><span>15 分</span></div><ul class="chk"><li>安全回顧</li><li>問答</li></ul></div>
+</div>
+<h3 class="h3">上課前準備</h3>
+<ol class="order"><li>手機充飽電、連上網路</li><li>準備好 Meta 帳號與密碼</li><li>有問題隨時舉手發問</li></ol>
+<details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>今天分三段，總共約 90 分鐘。</p><p>第一段 25 分：先用生活例子說明什麼是 AI 代理，接著大家一起下載 Muse、用 Meta 帳號登入。</p><p>第二段 50 分：三個手機範例——外送訂餐 15 分、每晚美股盤前分析 15 分、連結 Gmail 檢查信件 20 分。</p><p>第三段 15 分：回顧安全重點，最後開放問答。</p><p>請先確認手機有電、有網路，也記得自己的 Meta（Facebook／Instagram）帳號密碼。</p></details></div></section>
+<section class="slide " id="s3" data-title="什麼是 AI 代理？" aria-label="第 3 頁：什麼是 AI 代理？"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">3</span><h2>什麼是 AI 代理？</h2></header>
+<div class="rows3">
+  <div class="r3"><span class="rn">01</span><b class="pill p-o">聊天 AI</b><span class="rt">你問一句，它答一句</span></div>
+  <div class="r3"><span class="rn">02</span><b class="pill p-y">AI 代理</b><span class="rt">你給目標，它自己拆步驟動手做</span></div>
+  <div class="r3"><span class="rn">03</span><b class="pill p-b">停下來</b><span class="rt">需要你決定時，它才停下來問你</span></div>
+</div><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>先分清楚兩種 AI。</p><p>聊天 AI：你問一句，它答一句，像問路時旁邊的人告訴你怎麼走。</p><p>AI 代理：你只要說出目標，例如「幫我訂明天的晚餐」，它會自己拆成幾個步驟，實際去做。</p><p>重點：遇到需要你決定的事，例如付款、送出訂單，它會停下來先問你，由你按同意或拒絕。</p><p>Muse 就是 Meta 推出的這種個人 AI 代理。</p><p>來源：Meta 新聞稿 https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/</p></details></div></section>
+<section class="slide " id="s4" data-title="聊天 AI 和代理 Muse 差在哪？" aria-label="第 4 頁：聊天 AI 和代理 Muse 差在哪？"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">4</span><h2>聊天 AI 和代理 Muse 差在哪？</h2></header>
+<table class="cmp"><thead><tr><th>比較項目</th><th>一般聊天 AI</th><th class="hl">代理 Muse</th></tr></thead><tbody><tr><th scope="row">互動方式</th><td data-label="一般聊天 AI">你問一句、它答一句</td><td data-label="代理 Muse" class="hl">你給目標，它拆步驟自己往下做</td></tr><tr><th scope="row">查資料</th><td data-label="一般聊天 AI">用文字回答你</td><td data-label="代理 Muse" class="hl">自己開雲端瀏覽器上網操作</td></tr><tr><th scope="row">連接帳號</th><td data-label="一般聊天 AI">不一定</td><td data-label="代理 Muse" class="hl">可連 Gmail、Google 日曆、Instagram</td></tr><tr><th scope="row">關掉 App 後</th><td data-label="一般聊天 AI">停止</td><td data-label="代理 Muse" class="hl">在背景繼續做，有進度再通知</td></tr><tr><th scope="row">定時排程</th><td data-label="一般聊天 AI">多半沒有</td><td data-label="代理 Muse" class="hl">可設每天、每週的重複任務</td></tr><tr><th scope="row">寄信、付款</th><td data-label="一般聊天 AI">只給你內容，自己去做</td><td data-label="代理 Muse" class="hl">幫你準備好，你核准後才執行</td></tr></tbody></table>
+<details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>這張表一列一列對照，重點看右邊「代理 Muse」那一欄。</p><p>聊天 AI 是一問一答；Muse 是你給目標，它自己拆步驟往下做，還會開雲端瀏覽器實際上網操作。</p><p>Muse 可以連接 Gmail、Google 日曆、Instagram；關掉 App 也會在背景繼續做，有進度再通知你。</p><p>它可以設定每天、每週的重複任務。</p><p>最重要的是最後一列：寄信、付款這類動作，它只會先準備好，一定要你核准才會執行。</p><p class="srcs"><b>資料來源</b></p><ul class="src"><li><a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/" target="_blank" rel="noopener">https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/</a></li><li><a href="https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/" target="_blank" rel="noopener">https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/</a></li><li><a href="https://www.meta.com/help/superintelligence/1331373868832401/" target="_blank" rel="noopener">https://www.meta.com/help/superintelligence/1331373868832401/</a></li></ul></details></div></section>
+<section class="slide " id="s5" data-title="Muse 做事的五個步驟" aria-label="第 5 頁：Muse 做事的五個步驟"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">5</span><h2>Muse 做事的五個步驟</h2></header>
+<div class="five5">
+  <div class="card c-o "><h3>① 接到目標</h3><div class="cb"><p class="sub">你用一句話說目標</p><ul class="dots"><li>例：「週末台南一日遊」</li></ul></div></div>
+  <div class="card c-y "><h3>② 自己規劃</h3><div class="cb"><p class="sub">拆成一個個步驟</p><ul class="dots"><li>資訊不夠時，先問你人數、預算、日期</li></ul></div></div>
+  <div class="card c-b "><h3>③ 用工具做事</h3><div class="cb"><p class="sub">瀏覽器＋連接器</p><ul class="dots"><li>雲端瀏覽器開網頁、比價、填表</li><li>連接器讀取 Gmail、日曆、IG</li></ul></div></div>
+  <div class="card c-g "><h3>④ 行動前先問你</h3><div class="cb"><p class="sub">跳出核准卡</p><ul class="dots"><li>寄信、下單、付款前先問你</li><li>按「允許」才繼續</li></ul></div></div>
+  <div class="card c-o "><h3>⑤ 回報結果</h3><div class="cb"><p class="sub">整理好給你看</p><ul class="dots"><li>用表格、清單或檔案回報</li></ul></div></div>
+</div><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>Muse 做事大致分五步，用「週末台南一日遊」當例子。</p><p>一、你用一句話說出目標。二、它自己規劃步驟；資訊不夠時，會先問你人數、預算、日期。</p><p>三、它用工具做事：雲端瀏覽器幫你開網頁、比價、填表；連接器可以讀取 Gmail、日曆、Instagram。</p><p>四、要寄信、下單、付款之前，會跳出核准卡，你按「允許」它才繼續；不想要就按拒絕。</p><p>五、最後用表格、清單或檔案回報結果。</p><p class="srcs"><b>資料來源</b></p><ul class="src"><li><a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/" target="_blank" rel="noopener">https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/</a></li><li><a href="https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/" target="_blank" rel="noopener">https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/</a></li><li><a href="https://www.meta.com/help/superintelligence/1331373868832401/" target="_blank" rel="noopener">https://www.meta.com/help/superintelligence/1331373868832401/</a></li></ul></details></div></section>
+<section class="slide " id="s6" data-title="代理的七個特色" aria-label="第 6 頁：代理的七個特色"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">6</span><h2>代理的七個特色</h2></header>
+<p class="lede">除了聊天，Muse 還有這些「代理」才有的能力</p>
+<div class="cols c2 top">
+  <div><ol class="feats"><li class="ft"><span class="fn">1</span><div><b>關掉 App 繼續做</b><span>在背景做事，有進度再通知你</span></div></li><li class="ft"><span class="fn">2</span><div><b>排程與重複任務</b><span>可設每天、每週自動執行</span></div></li><li class="ft"><span class="fn">3</span><div><b>記憶</b><span>可查看、修改，也能叫它忘記</span></div></li><li class="ft"><span class="fn">4</span><div><b>可觀看、可接手</b><span>「開啟瀏覽器」看它做，也能「取得瀏覽器控制權」</span></div></li><li class="ft"><span class="fn">5</span><div><b>安全把關</b><span>獨立安全代理 Sentinel 把關對外動作</span></div></li><li class="ft"><span class="fn">6</span><div><b>專屬「空間」</b><span>行程表、記帳表，會自己更新</span></div></li><li class="ft"><span class="fn">7</span><div><b>產出檔案</b><span>PDF、試算表、文件，存在「資料庫」</span></div></li></ol><p class="mark">※ 台灣版可產出的檔案類型尚未確認</p></div>
+  <figure class="photo "><img src="assets/img/s06-notify.jpg" alt="在家餐桌前看手機通知的女士（AI 生成真人寫實照片）" loading="lazy" decoding="async" style="aspect-ratio:1/1;object-position:50% 30%;"><figcaption class="ui">AI 生成示意照片</figcaption></figure>
+</div><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>七個特色快速帶過，後面範例都會實際看到。</p><p>1 關掉 App 它還會在背景繼續做，有進度再通知。2 可以設排程、重複任務。</p><p>3 它有記憶，你可以查看、修改，也能叫它忘記某件事。</p><p>4 可以按「開啟瀏覽器」看它怎麼操作，必要時「取得瀏覽器控制權」自己接手。</p><p>5 有獨立的安全代理 Sentinel 檢查對外動作。6 專屬「空間」，例如行程表、記帳表，會自己更新。</p><p>7 能產出 PDF、試算表、文件，存在「資料庫」；台灣版能用哪些檔案類型還沒確認，請以手機上實際看到的為準。</p><p>照片為 AI 生成示意照片。</p><p class="srcs"><b>資料來源</b></p><ul class="src"><li><a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/" target="_blank" rel="noopener">https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/</a></li><li><a href="https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/" target="_blank" rel="noopener">https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/</a></li><li><a href="https://free.com.tw/meta-muse/" target="_blank" rel="noopener">https://free.com.tw/meta-muse/</a></li><li><a href="https://www.meta.com/help/superintelligence/1331373868832401/" target="_blank" rel="noopener">https://www.meta.com/help/superintelligence/1331373868832401/</a></li></ul></details></div></section>
+<section class="slide " id="s7" data-title="雲端瀏覽器：看它做，也能接手" aria-label="第 7 頁：雲端瀏覽器：看它做，也能接手"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">7</span><h2>雲端瀏覽器：看它做，也能接手</h2></header>
+<div class="cols c2 top">
+  <div>
+    <ul class="dots"><li>Muse 在 Meta 的雲端電腦（Muse Secure VM）開網頁，不是用你手機的瀏覽器</li><li>關掉 App，它也會繼續做</li><li>點「開啟瀏覽器」看它即時操作（網頁版叫「開啟預覽」）</li><li>要登入或輸入驗證碼時，點「取得瀏覽器控制權」自己接手</li></ul>
+    <p class="key"><b>注意</b>在雲端瀏覽器登入，跟你手機上的外送 App 登入是兩回事</p>
+  </div>
+  <figure class="photo "><img src="assets/img/s07-sofa.jpg" alt="坐在沙發上專心看手機的男士（AI 生成真人寫實照片）" loading="lazy" decoding="async" style="aspect-ratio:4/3;object-position:50% 30%;"><figcaption class="ui">AI 生成示意照片，不是 Muse 實際畫面</figcaption></figure>
+</div><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>Muse 上網不是用你手機的瀏覽器，而是在 Meta 的雲端電腦（Muse Secure VM）上開網頁，所以關掉 App 它也會繼續做。</p><p>想看它在做什麼，點「開啟瀏覽器」就能即時觀看；用電腦網頁版的話，按鈕叫「開啟預覽」。</p><p>遇到要登入或輸入驗證碼，點「取得瀏覽器控制權」，由你自己輸入，完成後再交還給它。</p><p>提醒大家：你在雲端瀏覽器登入外送平台，跟你手機上外送 App 的登入是兩回事，帳號狀態不會互通。</p><p>照片為 AI 生成示意照片，不是 Muse 實際畫面。</p><p class="srcs"><b>資料來源</b></p><ul class="src"><li><a href="https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/" target="_blank" rel="noopener">https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/</a></li><li><a href="https://free.com.tw/meta-muse/" target="_blank" rel="noopener">https://free.com.tw/meta-muse/</a></li><li><a href="https://abmedia.io/meta-muse-guide" target="_blank" rel="noopener">https://abmedia.io/meta-muse-guide</a></li></ul></details></div></section>
+<section class="slide " id="s8" data-title="Muse 能做的九大類" aria-label="第 8 頁：Muse 能做的九大類"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">8</span><h2>Muse 能做的九大類</h2></header>
+<p class="lede">九大類用途，歸納成四組來看</p>
+<div class="cols c4">
+  <div class="card c-o "><h3>購物・旅遊</h3><div class="cb"><p class="sub">比價、訂位都能代勞</p><ul class="dots"><li>比價</li><li>降價追蹤</li><li>訂位訂票</li></ul></div></div>
+  <div class="card c-y "><h3>信件・研究</h3><div class="cb"><p class="sub">幫你讀、幫你整理</p><ul class="dots"><li>整理信件、行事曆</li><li>定時新聞、股市摘要</li></ul></div></div>
+  <div class="card c-b "><h3>提醒・IG 收藏</h3><div class="cb"><p class="sub">記得你記不住的事</p><ul class="dots"><li>繳費提醒</li><li>整理收藏的食譜、餐廳</li></ul></div></div>
+  <div class="card c-g "><h3>空間・檔案・學習</h3><div class="cb"><p class="sub">做出看得見的成果</p><ul class="dots"><li>行程頁、記帳表</li><li>PDF 檔案</li><li>學習計畫</li></ul></div></div>
+</div><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>Muse 能幫忙的事大致有九大類，這裡歸納成四組。</p><p>購物、旅遊：比價、降價追蹤、訂位訂票。</p><p>信件、研究：整理信件和行事曆，定時做新聞、股市摘要。</p><p>提醒、IG 收藏：繳費提醒，把收藏的食譜、餐廳整理好。</p><p>空間、檔案、學習：做行程頁、記帳表、PDF 檔案、學習計畫。</p><p>下一頁開始看實際的生活例子。</p><p class="srcs"><b>資料來源</b></p><ul class="src"><li><a href="https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/" target="_blank" rel="noopener">https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/</a></li><li><a href="https://free.com.tw/meta-muse/" target="_blank" rel="noopener">https://free.com.tw/meta-muse/</a></li><li><a href="https://applealmond.com/posts/335261" target="_blank" rel="noopener">https://applealmond.com/posts/335261</a></li></ul></details></div></section>
+<section class="slide " id="s9" data-title="生活例子（上）" aria-label="第 9 頁：生活例子（上）"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">9</span><h2>生活例子（上）</h2></header>
+<p class="lede">從生活小事開始，交給 Muse 去跑腿</p>
+<div class="cols c2">
+  <div class="card c-o "><h3>比價</h3><div class="cb"><p>問它 AirPods 在 momo、PChome、蝦皮哪家便宜</p></div></div>
+  <div class="card c-y "><h3>訂位訂票</h3><div class="cb"><p>用 inline 查餐廳空位；台鐵查班次，停在付款前；每小時幫你看高鐵空位</p></div></div>
+  <div class="card c-b "><h3>信件行事曆</h3><div class="cb"><p>未讀信分成「今天要回」「有空再看」「廣告」；找出撞期的行程</p></div></div>
+  <div class="card c-g "><h3>定時摘要</h3><div class="cb"><p>每天整理 5 則重要新聞，附上來源</p></div></div>
+</div>
+<p class="mark">※ 合作夥伴陸續上線，實際可用服務以 App 內顯示為準</p><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>四個生活例子，都是可以直接開口交給 Muse 的事。</p><p>比價：例如問它 AirPods 在 momo、PChome、蝦皮哪一家便宜。</p><p>訂位訂票：用 inline 查餐廳空位；台鐵查班次，它會停在付款前讓你決定；也可以請它每小時幫你看高鐵空位。</p><p>信件行事曆：把未讀信分成「今天要回」「有空再看」「廣告」，再找出撞期的行程。</p><p>定時摘要：每天整理 5 則重要新聞，附上來源，方便你自己查證。</p><p>台灣的合作夥伴還在陸續上線，實際能用哪些服務以 App 內顯示為準。</p><p class="srcs"><b>資料來源</b></p><ul class="src"><li><a href="https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/" target="_blank" rel="noopener">https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/</a></li><li><a href="https://free.com.tw/meta-muse/" target="_blank" rel="noopener">https://free.com.tw/meta-muse/</a></li><li><a href="https://applealmond.com/posts/335261" target="_blank" rel="noopener">https://applealmond.com/posts/335261</a></li><li><a href="https://www.cna.com.tw/news/ait/202612100045.aspx" target="_blank" rel="noopener">https://www.cna.com.tw/news/ait/202612100045.aspx</a></li><li><a href="https://abmedia.io/meta-muse-guide" target="_blank" rel="noopener">https://abmedia.io/meta-muse-guide</a></li></ul></details></div></section>
+<section class="slide " id="s10" data-title="生活例子（下）" aria-label="第 10 頁：生活例子（下）"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">10</span><h2>生活例子（下）</h2></header>
+<div class="cols c2 top">
+  <div class="stack">
+    <div class="hero-card"><b class="hk">繳卡費提醒</b><span class="hbig">每月 5 號</span><p>每個月 5 號提醒你繳信用卡費</p><p class="sub2">設定一次，之後每個月自動提醒</p></div>
+    <div class="card c-y "><h3>IG 收藏</h3><div class="cb"><p>把收藏的食譜 Reels 整理成食材採買清單</p></div></div>
+    <div class="card c-b "><h3>專屬空間</h3><div class="cb"><p>關西 5 天 4 夜旅遊頁、家庭記帳表</p></div></div>
+    <div class="card c-g "><h3>產出檔案</h3><div class="cb"><p>把社區活動公告整理成一頁 A4 PDF</p></div></div>
+    <div class="card c-o "><h3>學習計畫</h3><div class="cb"><p>三個月學基礎日文，每週日晚上 8 點問你進度</p></div></div>
+  </div>
+  <figure class="photo "><img src="assets/img/s10-kitchen.jpg" alt="廚房裡一起看手機規劃採買的夫妻（AI 生成真人寫實照片）" loading="lazy" decoding="async" style="aspect-ratio:1/1;object-position:50% 40%;"><figcaption class="ui">AI 生成示意照片</figcaption></figure>
+</div><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>再看四個生活例子。最簡單的先從提醒開始：跟它說「每月 5 號提醒我繳卡費」，設定一次就會每個月提醒。</p><p>IG 收藏：把你收藏的食譜 Reels 整理成食材採買清單。</p><p>專屬空間：例如關西 5 天 4 夜的旅遊頁、家庭記帳表，它會幫你整理成一頁。</p><p>產出檔案：把社區活動公告整理成一頁 A4 PDF，方便列印張貼。</p><p>學習計畫：三個月學基礎日文，請它每週日晚上 8 點問你進度。</p><p>照片為 AI 生成示意照片。</p><p class="srcs"><b>資料來源</b></p><ul class="src"><li><a href="https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/" target="_blank" rel="noopener">https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/</a></li><li><a href="https://free.com.tw/meta-muse/" target="_blank" rel="noopener">https://free.com.tw/meta-muse/</a></li><li><a href="https://abmedia.io/meta-muse-guide" target="_blank" rel="noopener">https://abmedia.io/meta-muse-guide</a></li></ul></details></div></section>
+<section class="slide " id="s11" data-title="手機下載與登入" aria-label="第 11 頁：手機下載與登入"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">11</span><h2>手機下載與登入</h2></header>
+<ol class="steps4">
+  <li class="st"><span class="sn">①</span><div><b>下載 App</b><p>下載「Muse from Meta」（iOS 18 以上或 Android）</p><p>認明開發者 Meta Platforms, Inc.，商店有名字很像的 App</p></div></li>
+  <li class="st"><span class="sn">②</span><div><b>登入</b><p>滿 18 歲，用 Meta 帳號登入</p></div></li>
+  <li class="st"><span class="sn">③</span><div><b>打開通知</b><p>打開通知，才收得到進度和核准</p></div></li>
+  <li class="st"><span class="sn">④</span><div><b>設定權限</b><p>權限設成「一律詢問」，每次動作前先問你</p></div></li>
+</ol>
+<p class="mark">※ 免費版每週有用量上限（官方未公布數字）</p><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>現在大家一起拿出手機，照四個步驟做。</p><p>第一步：到 App Store 或 Google Play 搜尋「Muse from Meta」，iPhone 要 iOS 18 以上，Android 也可以。一定要認明開發者是 Meta Platforms, Inc.，商店裡有名字很像的 App，不要裝錯。</p><p>第二步：要滿 18 歲，用你的 Meta 帳號（Facebook 或 Instagram 帳號）登入。</p><p>第三步：打開通知，不然收不到它的進度和核准通知。</p><p>第四步：權限設成「一律詢問」，它每次要動作前都會先問你。</p><p>補充：免費版每週有用量上限，官方沒有公布確切數字，用完要等下週。</p><p class="srcs"><b>資料來源</b></p><ul class="src"><li><a href="https://www.meta.com/help/superintelligence/1331373868832401/" target="_blank" rel="noopener">https://www.meta.com/help/superintelligence/1331373868832401/</a></li><li><a href="https://abmedia.io/meta-muse-guide" target="_blank" rel="noopener">https://abmedia.io/meta-muse-guide</a></li><li><a href="https://www.cna.com.tw/news/ait/202612100045.aspx" target="_blank" rel="noopener">https://www.cna.com.tw/news/ait/202612100045.aspx</a></li></ul></details></div></section>
+<section class="slide " id="s12" data-title="隱私先設定好" aria-label="第 12 頁：隱私先設定好"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">12</span><h2>隱私先設定好</h2></header>
+<p class="lede">開始用之前，先做好這三件事</p>
+<div class="cols c2 top">
+  <ol class="order big">
+    <li><b>關掉 AI 訓練選項</b>先關掉「協助改善我們的 AI 模型」（預設是開的）</li>
+    <li><b>敏感帳號先別連</b>公司信箱、網路銀行等敏感帳號，先不要連</li>
+    <li><b>用完可以斷開</b>到設定斷開連接器，也能叫它「忘記」某件事</li>
+  </ol>
+  <figure class="photo tall"><img src="assets/img/s12-privacy.jpg" alt="在家調整手機設定的長輩（AI 生成真人寫實照片）" loading="lazy" decoding="async" style="aspect-ratio:3/4;object-position:50% 30%;"><figcaption class="ui">AI 生成示意照片</figcaption></figure>
+</div><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>登入後先別急著用，隱私先設定好。</p><p>一、到設定裡找到「協助改善我們的 AI 模型」，台灣媒體實測這個選項預設是開的，建議先關掉。</p><p>二、公司信箱、網路銀行這類敏感帳號，先不要連給 Muse。</p><p>三、用完可以到設定斷開連接器；如果有不想讓它記得的事，也可以直接叫它「忘記」。</p><p>照片為 AI 生成示意照片。</p><p class="srcs"><b>資料來源</b></p><ul class="src"><li><a href="https://www.meta.com/help/superintelligence/1331373868832401/" target="_blank" rel="noopener">https://www.meta.com/help/superintelligence/1331373868832401/</a></li><li><a href="https://free.com.tw/meta-muse/" target="_blank" rel="noopener">https://free.com.tw/meta-muse/</a></li><li><a href="https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/" target="_blank" rel="noopener">https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/</a></li></ul></details></div></section>
+<section class="slide " id="s13" data-title="範例一：用 AI 幫我外送訂餐" aria-label="第 13 頁：範例一：用 AI 幫我外送訂餐"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">13</span><h2>範例一：用 AI 幫我外送訂餐</h2></header>
+<p class="lede">這個範例看什麼：Muse 自己拆步驟、在雲端瀏覽器上找餐廳比價、加入購物車，最後跳出核准卡等你決定</p>
+<div class="cols c2 top">
+  <div class="stack">
+    <div class="alert a-r"><span class="ai">停</span><div><b>重要：做到「送出訂單前」就停</b><p>課堂上示範按「拒絕」，不真的下單、不付款</p></div></div>
+    <div class="alert a-y"><span class="ai">!</span><div><b>注意：外送平台限制</b><p>台灣首波合作夥伴裡沒有 Uber Eats、foodpanda；外送網站可能要求登入或擋住自動操作 ※</p></div></div>
+    <p class="key"><b>備案</b>改用 inline 查餐廳訂位（有台灣實測成功）</p>
+  </div>
+  <figure class="photo "><img src="assets/img/s13-bento.jpg" alt="拿著手機、桌上放著雞腿便當的長輩（AI 生成真人寫實照片）" loading="lazy" decoding="async" style="aspect-ratio:4/3;object-position:50% 40%;"><figcaption class="ui">AI 生成示意照片</figcaption></figure>
+</div><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>範例一：請 Muse 幫我們外送訂餐。這個範例要看的是：它會自己拆步驟，在雲端瀏覽器上找餐廳、比價、加入購物車，最後跳出核准卡等你決定。</p><p>重要：我們只做到「送出訂單前」就停，課堂上示範按「拒絕」，不會真的下單，也不會付款。</p><p>注意：依中央社報導，台灣首波合作夥伴裡沒有 Uber Eats、foodpanda；外送網站可能要求登入，或擋住自動操作，所以不一定每次都成功。</p><p>備案：如果外送網站卡住，改用 inline 查餐廳訂位，台灣媒體實測可以成功。</p><p>照片為 AI 生成示意照片。</p><p class="srcs"><b>資料來源</b></p><ul class="src"><li><a href="https://www.cna.com.tw/news/ait/202612100045.aspx" target="_blank" rel="noopener">https://www.cna.com.tw/news/ait/202612100045.aspx</a></li><li><a href="https://applealmond.com/posts/335261" target="_blank" rel="noopener">https://applealmond.com/posts/335261</a></li><li><a href="https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/" target="_blank" rel="noopener">https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/</a></li></ul></details></div></section>
+<section class="slide " id="s14" data-title="範例一：手機操作步驟" aria-label="第 14 頁：範例一：手機操作步驟"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">14</span><h2>範例一：手機操作步驟</h2></header>
+<p class="lede">跟著老師，一個畫面做一步</p>
+<div class="cols c2 top">
+  <div><ol class="ssl"><li class="ss"><span class="sn2">1</span><div><b>畫面 1</b><span>打開 Muse App，進入聊天</span></div></li><li class="ss"><span class="sn2">2</span><div><b>畫面 2</b><span>貼上提示詞，送出</span></div></li><li class="ss"><span class="sn2">3</span><div><b>畫面 3</b><span>點「開啟瀏覽器」，看它找餐廳、比價</span></div></li><li class="ss"><span class="sn2">4</span><div><b>畫面 4</b><span>需要登入時，點「取得瀏覽器控制權」自己輸入</span></div></li><li class="ss"><span class="sn2">5</span><div><b>畫面 5</b><span>核准卡出現，按「拒絕」</span></div></li></ol><p class="key"><b>送出前停！</b>按拒絕</p></div>
+  <div><h3 class="h3 first">提示詞（請複製貼上）</h3><div class="pblock" data-prompt="p14-delivery"><div class="phead"><span class="plabel">外送訂餐提示詞（範例一）</span><button type="button" class="copy-btn" data-label="一鍵複製" aria-label="一鍵複製：外送訂餐提示詞（範例一）"><span class="copy-txt">一鍵複製</span></button></div><pre class="ptext" id="p14-delivery" tabindex="0">幫我在外送網站找台北市大安區附近、評價 4.5 星以上、40 分鐘內可送達的便當店，挑 3 家比較餐點價格和外送費，做成表格。再從最划算的一家，把一份雞腿便當加入購物車。到結帳頁就停下來給我確認，不要送出訂單，也不要付款。</pre></div></div>
+</div><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>我們一起在手機上做，一個畫面一步。</p><p>畫面 1：打開 Muse App，進入聊天。畫面 2：把提示詞貼上，送出。</p><p>畫面 3：點「開啟瀏覽器」，就能看它找餐廳、比價。</p><p>畫面 4：如果需要登入，點「取得瀏覽器控制權」，自己輸入帳號密碼，再交還給它。</p><p>畫面 5：核准卡出現時，今天我們一律按「拒絕」，不送出訂單、不付款。</p><p class="srcs"><b>資料來源</b></p><ul class="src"><li><a href="https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/" target="_blank" rel="noopener">https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/</a></li><li><a href="https://www.cna.com.tw/news/ait/202612100045.aspx" target="_blank" rel="noopener">https://www.cna.com.tw/news/ait/202612100045.aspx</a></li></ul></details></div></section>
+<section class="slide " id="s15" data-title="範例二：每晚 8:00 美股盤前分析" aria-label="第 15 頁：範例二：每晚 8:00 美股盤前分析"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">15</span><h2>範例二：每晚 8:00 美股盤前分析</h2></header>
+<p class="lede">這個範例看什麼：排程——定時、重複執行，關掉 App 它也會自己做</p>
+<div class="cols c2 top">
+  <div class="stack">
+    <div class="card c-o "><h3>怎麼設定</h3><div class="cb"><p>直接在聊天裡用講的，不用找按鈕</p></div></div>
+    <div class="alert a-y"><span class="ai">!</span><div><b>用量提醒</b><p>每次執行都會用到免費額度</p></div></div>
+  </div>
+  <div><h3 class="h3 first">提示詞（請複製貼上）</h3><div class="pblock" data-prompt="p15-us-premarket"><div class="phead"><span class="plabel">每晚 8:00 美股盤前分析提示詞（範例二）</span><button type="button" class="copy-btn" data-label="一鍵複製" aria-label="一鍵複製：每晚 8:00 美股盤前分析提示詞（範例二）"><span class="copy-txt">一鍵複製</span></button></div><pre class="ptext" id="p15-us-premarket" tabindex="0">從今天開始，每天晚上 8:00（台灣時間）給我一份美股盤前分析，內容包括：
+1. 道瓊、標普 500、那斯達克期貨的盤前漲跌；
+2. 今晚要公布的重要經濟數據和財報；
+3. 盤前漲跌幅最大的 5 檔個股和原因；
+4. 一句話總結今晚的觀察重點。
+用繁體中文、表格呈現，並附資料來源。只整理資訊，不要給買賣建議。</pre></div></div>
+</div>
+<p class="disc">本範例僅為 AI 操作示範，不構成投資建議</p><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>範例二：讓 Muse 每天晚上 8 點自動給你一份美股盤前分析。</p><p>這個範例要看的是「排程」：設定一次，它會定時、重複執行；就算關掉 App，它也會自己做，做好再通知你。</p><p>怎麼設定？不用找按鈕，直接在聊天裡用講的就好，把下面的提示詞貼上送出。</p><p>提醒：每次執行都會用到免費額度。</p><p>台灣時間晚上 8 點，美股還沒開盤，正好看盤前資訊。本範例僅為 AI 操作示範，不構成投資建議。</p><p class="srcs"><b>資料來源</b></p><ul class="src"><li><a href="https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/" target="_blank" rel="noopener">https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/</a></li><li><a href="https://free.com.tw/meta-muse/" target="_blank" rel="noopener">https://free.com.tw/meta-muse/</a></li></ul></details></div></section>
+<section class="slide " id="s16" data-title="範例二：時差與排程管理" aria-label="第 16 頁：範例二：時差與排程管理"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">16</span><h2>範例二：時差與排程管理</h2></header>
+<div class="cols c2">
+  <div class="card c-b"><h3>冬令（現在）</h3><div class="cb big2"><p>台灣 20:00 = 美東 07:00</p><p>美股開盤 = 台灣 22:30</p></div></div>
+  <div class="card c-y"><h3>夏令（3 月中～11 月初）</h3><div class="cb big2"><p>台灣 20:00 = 美東 08:00</p><p>美股開盤 = 台灣 21:30</p></div></div>
+</div>
+<dl class="kv">
+  <dt>查看排程</dt><dd>點 Muse 頭像 →「排定任務」頁籤 ※ 英文版叫 Upcoming，台灣版名稱以畫面為準</dd>
+  <dt>停止排程</dt><dd>直接說「停掉每天晚上 8 點的美股盤前分析」，或在排定任務頁取消</dd>
+  <dt>提醒</dt><dd>重複任務會一直執行到你取消，每次都會用到免費額度</dd>
+</dl>
+<p class="disc">本範例僅為 AI 操作示範，不構成投資建議</p><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>時差要注意：現在是冬令時間，台灣晚上 8 點等於美東早上 7 點，美股開盤是台灣時間晚上 10 點半。</p><p>3 月中到 11 月初是夏令時間，台灣晚上 8 點等於美東早上 8 點，開盤提早到台灣晚上 9 點半。2026 年夏令時間在 11 月 1 日結束，2027 年 3 月 14 日開始。</p><p>查看排程：點 Muse 頭像，進到「排定任務」頁籤；英文版叫 Upcoming，台灣版名稱請以畫面為準。</p><p>停止排程：直接跟它說「停掉每天晚上 8 點的美股盤前分析」，或在排定任務頁取消。</p><p>提醒：重複任務會一直執行到你取消，每次執行都會用到免費額度。</p><p>本範例僅為 AI 操作示範，不構成投資建議。</p><p class="srcs"><b>資料來源</b></p><ul class="src"><li><a href="https://www.meta.com/help/superintelligence/1331373868832401/" target="_blank" rel="noopener">https://www.meta.com/help/superintelligence/1331373868832401/</a></li><li><a href="https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/" target="_blank" rel="noopener">https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/</a></li><li><a href="https://abmedia.io/meta-muse-guide" target="_blank" rel="noopener">https://abmedia.io/meta-muse-guide</a></li></ul></details></div></section>
+<section class="slide " id="s17" data-title="範例三：先連結 Gmail" aria-label="第 17 頁：範例三：先連結 Gmail"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">17</span><h2>範例三：先連結 Gmail</h2></header>
+<p class="key"><b>建議</b>用個人或測試帳號，不要用公司信箱</p>
+<ol class="gsteps"><li class="gs"><span class="gl">畫面 1</span><b>開始連結</b><ul class="dots"><li>在聊天裡說「連結我的 Gmail」</li><li>或到「設定」→「連接器」</li></ul></li><li class="gs"><span class="gl">畫面 2</span><b>找到 Gmail</b><ul class="dots"><li>點「Connect（連結）」</li></ul></li><li class="gs"><span class="gl">畫面 3</span><b>看說明</b><ul class="dots"><li>閱讀說明後點「Continue（繼續）」</li></ul></li><li class="gs"><span class="gl">畫面 4</span><b>登入 Google</b><ul class="dots"><li>登入你的 Google 帳號</li></ul></li><li class="gs"><span class="gl">畫面 5</span><b>選權限</b><ul class="dots"><li>權限選「唯讀」，完成 ※</li></ul></li></ol>
+<p class="mark">※ 台灣媒體實測看到可選「唯讀」或「讀取和寫入」，以實際畫面為準</p><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>範例三要讓 Muse 讀 Gmail，所以先連結帳號。建議用個人或測試帳號，不要用公司信箱。</p><p>畫面 1：在聊天裡說「連結我的 Gmail」，或到「設定」→「連接器」。</p><p>畫面 2：找到 Gmail，點「Connect（連結）」。畫面 3：閱讀說明後點「Continue（繼續）」。</p><p>畫面 4：登入你的 Google 帳號。畫面 5：權限選「唯讀」，完成。</p><p>台灣媒體實測看到可以選「唯讀」或「讀取和寫入」，按鈕名稱以實際畫面為準；今天一律選唯讀。</p><p class="srcs"><b>資料來源</b></p><ul class="src"><li><a href="https://www.meta.com/help/superintelligence/1331373868832401/" target="_blank" rel="noopener">https://www.meta.com/help/superintelligence/1331373868832401/</a></li><li><a href="https://free.com.tw/meta-muse/" target="_blank" rel="noopener">https://free.com.tw/meta-muse/</a></li><li><a href="https://abmedia.io/meta-muse-guide" target="_blank" rel="noopener">https://abmedia.io/meta-muse-guide</a></li></ul></details></div></section>
+<section class="slide " id="s18" data-title="範例三：檢查這週該注意的信" aria-label="第 18 頁：範例三：檢查這週該注意的信"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">18</span><h2>範例三：檢查這週該注意的信</h2></header>
+<div class="cols c2 top">
+  <div><h3 class="h3 first">提示詞（請複製貼上）</h3><div class="pblock" data-prompt="p18-gmail"><div class="phead"><span class="plabel">Gmail 本週該關注的信 提示詞（範例三）</span><button type="button" class="copy-btn" data-label="一鍵複製" aria-label="一鍵複製：Gmail 本週該關注的信 提示詞（範例三）"><span class="copy-txt">一鍵複製</span></button></div><pre class="ptext" id="p18-gmail" tabindex="0">幫我看 Gmail 這週（週一到今天）收到的信，找出我該注意的：需要我回覆的、有截止日期的、帳單或繳費通知、重要的帳號或安全通知。做成表格：寄件人、主旨、為什麼重要、建議下一步。廣告和電子報不用列。只讀取，不要回信、刪除、封存或標示已讀。</pre></div></div>
+  <div class="card c-r "><h3>用完怎麼斷開</h3><div class="cb"><ul class="dots"><li>「設定」→「連接器」→「已連結」→ 中斷連結</li><li>斷開後它記得的內容不會自動刪除，要另外說「忘記我 Gmail 的內容」</li><li>不想連自己的信箱，可以只看老師示範</li></ul></div></div>
+</div><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>連好 Gmail 之後，請它幫我們檢查這週該注意的信。把下面的提示詞貼上送出，可以點「開啟瀏覽器」看進度。</p><p>重點是最後一句：只讀取，不要回信、刪除、封存或標示已讀。</p><p>用完怎麼斷開：「設定」→「連接器」→「已連結」→ 中斷連結。</p><p>要注意：斷開後，它已經記得的內容不會自動刪除，要另外跟它說「忘記我 Gmail 的內容」。</p><p>不想連自己信箱的同學，可以只看老師示範。</p><p class="srcs"><b>資料來源</b></p><ul class="src"><li><a href="https://www.meta.com/help/superintelligence/1331373868832401/" target="_blank" rel="noopener">https://www.meta.com/help/superintelligence/1331373868832401/</a></li><li><a href="https://abmedia.io/meta-muse-guide" target="_blank" rel="noopener">https://abmedia.io/meta-muse-guide</a></li><li><a href="https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/" target="_blank" rel="noopener">https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/</a></li></ul></details></div></section>
+<section class="slide " id="s19" data-title="目前做不到、要注意的事" aria-label="第 19 頁：目前做不到、要注意的事"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">19</span><h2>目前做不到、要注意的事</h2></header>
+<div class="cols c3">
+  <div class="card c-r "><h3>台灣限制</h3><div class="cb"><ul class="dots"><li>還不能代為付款，最後付款要自己來</li><li>合作夥伴（momo、PChome、蝦皮、長榮、Agoda、KKday、Klook、FunNow、inline 等）陸續上線，不一定都能用</li></ul></div></div>
+  <div class="card c-y "><h3>尚未確認 ※</h3><div class="cb"><ul class="dots"><li>語音模式、WhatsApp 在台灣能不能用</li><li>免費額度每週上限，官方未公布數字</li></ul></div></div>
+  <div class="card c-b "><h3>自己注意</h3><div class="cb"><ul class="dots"><li>AI 可能出錯，價格、日期、訂位結果要回原網站核對</li><li>有些網站會擋自動操作，要自己接手</li><li>限 18 歲以上</li></ul></div></div>
+</div><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>最後整理目前做不到、要注意的事。</p><p>台灣限制：Muse 還不能代為付款，最後付款一定要自己來。合作夥伴像 momo、PChome、蝦皮、長榮、Agoda、KKday、Klook、FunNow、inline 等陸續上線，不一定每個都能用。</p><p>尚未確認：語音模式、WhatsApp 在台灣能不能用，目前還沒確認；免費額度每週有上限，官方沒有公布數字。</p><p>自己注意：AI 可能出錯，價格、日期、訂位結果一定要回原網站核對；有些網站會擋自動操作，要自己接手；使用者限 18 歲以上。</p><p class="srcs"><b>資料來源</b></p><ul class="src"><li><a href="https://www.cna.com.tw/news/ait/202612100045.aspx" target="_blank" rel="noopener">https://www.cna.com.tw/news/ait/202612100045.aspx</a></li><li><a href="https://www.meta.com/help/superintelligence/1331373868832401/" target="_blank" rel="noopener">https://www.meta.com/help/superintelligence/1331373868832401/</a></li><li><a href="https://free.com.tw/meta-muse/" target="_blank" rel="noopener">https://free.com.tw/meta-muse/</a></li></ul></details></div></section>
+<section class="slide " id="s20" data-title="安全小抄" aria-label="第 20 頁：安全小抄"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">20</span><h2>安全小抄</h2></header>
+<div class="cols c2">
+  <div class="card c-o "><h3>① 看清楚核准卡再按</h3><div class="cb"><p>確認內容、金額、收件人，再按「允許」</p></div></div>
+  <div class="card c-y "><h3>② 少按「一律允許」</h3><div class="cb"><p>保留每一次確認的機會</p></div></div>
+  <div class="card c-b "><h3>③ 結果自己核對</h3><div class="cb"><p>價格、日期回原網站再看一次</p></div></div>
+  <div class="card c-g "><h3>④ 不連公司信箱、網銀</h3><div class="cb"><p>敏感帳號先不要交給 AI 代理</p></div></div>
+</div>
+<p class="key"><b>用完斷開</b>用完就到設定斷開連接器</p><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>最後給大家一張安全小抄，記住四件事加一個習慣。</p><p>一、看清楚核准卡再按：內容、金額、收件人都確認了，再按「允許」。</p><p>二、少按「一律允許」，保留每一次確認的機會。</p><p>三、結果自己核對：價格、日期回原網站再看一次。</p><p>四、不連公司信箱、網路銀行這類敏感帳號。</p><p>中間這個習慣最重要：用完就到設定斷開連接器。</p><p class="srcs"><b>資料來源</b></p><ul class="src"><li><a href="https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/" target="_blank" rel="noopener">https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/</a></li><li><a href="https://www.meta.com/help/superintelligence/1331373868832401/" target="_blank" rel="noopener">https://www.meta.com/help/superintelligence/1331373868832401/</a></li></ul></details></div></section>
+<section class="slide " id="s21" data-title="回顧：哪一步最像一個助理？" aria-label="第 21 頁：回顧：哪一步最像一個助理？"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">21</span><h2>回顧：哪一步最像一個助理？</h2></header>
+<div class="cols c2 top">
+  <div>
+    <p class="big3">哪一步最像<br>一個助理？</p>
+    <p class="lede">請分享：今天三個範例裡，你覺得 Muse 哪一步最讓你驚訝？</p>
+  </div>
+  <figure class="photo "><img src="assets/img/s21-share.jpg" alt="社區教室裡舉手分享的學員（AI 生成真人寫實照片）" loading="lazy" decoding="async" style="aspect-ratio:4/3;object-position:50% 35%;"><figcaption class="ui">AI 生成示意照片</figcaption></figure>
+</div><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>回顧時間。請大家想一想：今天三個範例——外送訂餐、美股盤前分析、檢查 Gmail——哪一步最像一個助理？</p><p>請兩三位同學分享：Muse 哪一步最讓你驚訝？是自己拆步驟、在雲端瀏覽器上操作、定時排程，還是行動前先問你？</p><p>照片為 AI 生成示意照片。</p></details></div></section>
+<section class="slide qa" id="s22" data-title="問答" aria-label="第 22 頁：問答"><div class="wrap"><header class="sh"><span class="num" aria-hidden="true">22</span><h2>問答</h2></header>
+<div class="cols c2 top">
+  <div>
+    <p class="big3">問答</p>
+    <p class="thx">謝謝大家</p>
+    <p class="lecturer">社區大學 AI 應用課・林文彬老師</p>
+  </div>
+  <figure class="photo "><img src="assets/img/s22-clap.jpg" alt="課程結束時學員鼓掌、老師微笑（AI 生成真人寫實照片）" loading="lazy" decoding="async" style="aspect-ratio:4/3;object-position:50% 35%;"><figcaption class="ui">示意人物（AI 生成），非講師本人</figcaption></figure>
+</div><details class="more"><summary>老師口述重點與資料來源（點開看）</summary><p>問答時間：剛剛操作卡住的地方、或想再試的用法，都歡迎提出來。</p><p>回家練習建議：先用「繳費提醒」這類簡單任務熟悉，再慢慢試範例二的排程。</p><p>謝謝大家今天的參與！</p><p>照片為 AI 生成示意照片，非本人。</p></details></div></section>
+</main>
+<nav id="controls" aria-label="翻頁">
+  <button type="button" id="prev" aria-label="上一頁"><span aria-hidden="true">‹</span> 上一頁</button>
+  <button type="button" id="tocbtn" aria-haspopup="dialog" aria-label="開啟目錄"><span aria-hidden="true">☰</span> <span id="pgno" aria-live="polite">1 / 22</span></button>
+  <button type="button" id="next" aria-label="下一頁">下一頁 <span aria-hidden="true">›</span></button>
+</nav>
+<div id="toc" class="toc" role="dialog" aria-modal="true" aria-label="目錄・跳頁" hidden>
+  <div class="toc-panel">
+    <div class="toc-head"><h2>目錄・跳頁</h2><button type="button" id="tocclose" aria-label="關閉目錄">✕</button></div>
+    <ol><li><button type="button" data-go="1"><span class="tn">1</span><span class="tt">封面</span></button></li><li><button type="button" data-go="2"><span class="tn">2</span><span class="tt">課程流程</span></button></li><li><button type="button" data-go="3"><span class="tn">3</span><span class="tt">什麼是 AI 代理？</span></button></li><li><button type="button" data-go="4"><span class="tn">4</span><span class="tt">聊天 AI 和代理 Muse 差在哪？</span></button></li><li><button type="button" data-go="5"><span class="tn">5</span><span class="tt">Muse 做事的五個步驟</span></button></li><li><button type="button" data-go="6"><span class="tn">6</span><span class="tt">代理的七個特色</span></button></li><li><button type="button" data-go="7"><span class="tn">7</span><span class="tt">雲端瀏覽器：看它做，也能接手</span></button></li><li><button type="button" data-go="8"><span class="tn">8</span><span class="tt">Muse 能做的九大類</span></button></li><li><button type="button" data-go="9"><span class="tn">9</span><span class="tt">生活例子（上）</span></button></li><li><button type="button" data-go="10"><span class="tn">10</span><span class="tt">生活例子（下）</span></button></li><li><button type="button" data-go="11"><span class="tn">11</span><span class="tt">手機下載與登入</span></button></li><li><button type="button" data-go="12"><span class="tn">12</span><span class="tt">隱私先設定好</span></button></li><li><button type="button" data-go="13"><span class="tn">13</span><span class="tt">範例一：用 AI 幫我外送訂餐</span></button></li><li><button type="button" data-go="14"><span class="tn">14</span><span class="tt">範例一：手機操作步驟</span></button></li><li><button type="button" data-go="15"><span class="tn">15</span><span class="tt">範例二：每晚 8:00 美股盤前分析</span></button></li><li><button type="button" data-go="16"><span class="tn">16</span><span class="tt">範例二：時差與排程管理</span></button></li><li><button type="button" data-go="17"><span class="tn">17</span><span class="tt">範例三：先連結 Gmail</span></button></li><li><button type="button" data-go="18"><span class="tn">18</span><span class="tt">範例三：檢查這週該注意的信</span></button></li><li><button type="button" data-go="19"><span class="tn">19</span><span class="tt">目前做不到、要注意的事</span></button></li><li><button type="button" data-go="20"><span class="tn">20</span><span class="tt">安全小抄</span></button></li><li><button type="button" data-go="21"><span class="tn">21</span><span class="tt">回顧：哪一步最像一個助理？</span></button></li><li><button type="button" data-go="22"><span class="tn">22</span><span class="tt">問答</span></button></li></ol>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="nojs">此教學頁需要開啟 JavaScript 才能翻頁與一鍵複製。</p></noscript>
+<script src="js/main.js"></script>
+</body>
+</html>
