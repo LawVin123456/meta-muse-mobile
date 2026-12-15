@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muse AI 主要功能與手機實作｜林文彬老師</title>
+<meta name="description" content="桃園航空城聯合服務中心 Muse AI 手機實作課程：Agent 介紹、推薦碼、訂餐實例、工作生活應用、影片生成。提示詞一鍵複製。">
+<style>
+:root{--bg:#0f172a;--card:#ffffff;--ink:#14213d;--muted:#5b6b82;--accent:#2563eb;--accent2:#f59e0b;--soft:#eef4ff;--radius:22px}
+*{box-sizing:border-box}html,body{margin:0;height:100%;font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:var(--accent)}
+.deck{height:100dvh;display:flex;flex-direction:column}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;color:#fff;font-size:14px}
+header b{font-size:15px}
+#counter{opacity:.85;white-space:nowrap}
+.progress{height:5px;background:rgba(255,255,255,.18)}#bar{height:100%;width:0;background:var(--accent2);transition:width .3s}
+main{flex:1;overflow:hidden;position:relative}
+.slide{position:absolute;inset:0;padding:18px;display:none;overflow:auto}
+.slide.active{display:block}
+.card{max-width:1080px;margin:0 auto;background:var(--card);border-radius:var(--radius);padding:clamp(20px,4vw,44px);min-height:100%;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.kicker{color:var(--accent);font-weight:800;letter-spacing:.08em;font-size:13px;text-transform:uppercase}
+h1{font-size:clamp(34px,6vw,64px);line-height:1.12;margin:.25em 0}
+h2{font-size:clamp(28px,4.6vw,46px);line-height:1.18;margin:.2em 0 .45em}
+h3{font-size:clamp(19px,2.6vw,25px);margin:1em 0 .4em}
+p,li{font-size:clamp(17px,2.2vw,21px);line-height:1.65}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.slide{padding:10px}header{font-size:12px}}
+img.photo{width:100%;border-radius:18px;display:block;aspect-ratio:4/3;object-fit:cover;background:#dbeafe}
+.caption{font-size:13px;color:var(--muted);margin-top:6px}
+.pill{display:inline-block;background:var(--soft);color:var(--accent);border-radius:999px;padding:6px 12px;font-weight:700;margin:4px 4px 4px 0;font-size:15px}
+.prompt{background:#0f172a;color:#fff;border-radius:16px;padding:16px 16px 12px;margin:14px 0}
+.prompt p{margin:0 0 10px;font-size:clamp(16px,2vw,20px)}
+.copy{border:0;background:var(--accent2);color:#111827;font-weight:800;border-radius:999px;padding:9px 16px;cursor:pointer;font-size:15px}
+.copy:active{transform:scale(.98)}
+.phone{max-width:340px;margin:0 auto;background:#111827;border-radius:36px;padding:12px;box-shadow:0 16px 40px rgba(0,0,0,.25)}
+.screen{background:#f8fafc;border-radius:28px;padding:18px;min-height:420px}
+.bubble{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:12px 14px;margin:10px 0;font-size:16px;line-height:1.55}
+.bubble.me{background:var(--accent);color:#fff;margin-left:42px}
+.bubble.ai{margin-right:42px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:16px}
+.step{background:var(--soft);border-radius:16px;padding:16px}
+.step b{font-size:20px}
+table{width:100%;border-collapse:collapse;font-size:clamp(15px,2vw,19px)}
+th,td{border-bottom:1px solid #e5e7eb;padding:12px 10px;text-align:left;vertical-align:top}
+th{color:var(--accent)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
+nav button{border:0;border-radius:999px;padding:13px 22px;font-size:17px;font-weight:800;cursor:pointer;background:#fff;color:var(--ink)}
+nav button.primary{background:var(--accent2)}
+nav button:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.dot{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.35);border:0;padding:0;cursor:pointer}
+.dot.on{background:var(--accent2)}
+.note{background:#fff7ed;border-left:5px solid var(--accent2);padding:14px 16px;border-radius:12px}
+</style>
+</head>
+<body>
+<div class="deck">
+<header><b>Muse AI 主要功能與手機實作</b><span id="counter"></span></header>
+<div class="progress"><div id="bar"></div></div>
+<main id="main">
+
+<section class="slide"><div class="card"><div class="grid"><div>
+<div class="kicker">桃園航空城聯合服務中心</div>
+<h1>Muse AI<br>主要功能與手機實作</h1>
+<p>講師：林文彬<br>115年12月18日（五）上午 9:00–12:00</p>
+<p class="muted">全程用手機實作。用下方按鈕、左右滑動，或鍵盤 ← → 翻頁。看到黃色按鈕的提示詞，可以一鍵複製。</p>
+<span class="pill">何謂 Agent</span><span class="pill">推薦碼</span><span class="pill">訂餐實例</span><span class="pill">工作生活應用</span><span class="pill">影片生成</span>
+</div><div><img class="photo" src="https://lawvin123456.github.io/meta-muse-mobile/assets/img/s01-cover.jpg" alt="教室裡學員拿著手機實作"><div class="caption">AI 生成示意照片，不是 Muse 實際畫面</div></div></div></div></section>
+
+<section class="slide"><div class="card">
+<div class="kicker">課程總覽</div><h2>三節課，動手做完三件事</h2>
+<table><tr><th>節次</th><th>時間</th><th>內容</th></tr>
+<tr><td>第一節</td><td>09:00–09:50</td><td>Muse AI 介紹、何謂 Agent、推薦碼使用、第一次任務交代</td></tr>
+<tr><td>第二節</td><td>10:00–10:50</td><td>Agent 實例：訂小籠包；工作與生活應用實作</td></tr>
+<tr><td>第三節</td><td>11:00–11:50</td><td>影片生成實作、成果分享</td></tr></table>
+<p class="note">學員準備：手機充飽電、行動網路或 Wi-Fi、Muse App。連接 Gmail／行事曆是自願示範，不連接也能完成實作。</p>
+</div></section>
+
+<section class="slide"><div class="card">
+<div class="kicker">第一節</div><h2>何謂 Agent？</h2>
+<div class="steps">
+<div class="step"><b>聊天 AI</b><p>你問一句，它答一句，給你答案。</p></div>
+<div class="step"><b>Agent</b><p>你交代一個目標，它自己拆步驟、查資料、操作網站，做完回來報告。</p></div>
+<div class="step"><b>你做決定</b><p>付款、寄信、送出訂單之前，它停下來先問你。</p></div>
+</div>
+<p style="font-size:clamp(22px,3.4vw,34px);font-weight:800">聊天 AI 給答案，Agent 交成果。</p>
+<div class="prompt"><p>幫我整理今天最重要的三件事，並提醒我下午要做的事。</p><button class="copy">一鍵複製提示詞</button></div>
+</div></section>
+
+<section class="slide"><div class="card">
+<div class="kicker">第一節</div><h2>Muse 主要功能</h2>
+<div class="steps">
+<div class="step"><b>聊天與語音</b><p>打字、語音輸入、拍照上傳、傳檔案。</p></div>
+<div class="step"><b>查資料</b><p>上網查證、整理重點、標註來源。</p></div>
+<div class="step"><b>操作網站</b><p>比價、訂餐、訂票，付款前先確認。</p></div>
+<div class="step"><b>連接帳號</b><p>Gmail、Google 行事曆，整理信件與行程。</p></div>
+<div class="step"><b>排程提醒</b><p>每天、每週自動整理，例如開盤前股市簡報。</p></div>
+<div class="step"><b>做作品</b><p>文件、表格、圖片、30 秒影片。</p></div>
+</div>
+</div></section>
+
+<section class="slide"><div class="card"><div class="grid"><div>
+<div class="kicker">第一節實作</div><h2>推薦碼使用</h2>
+<ol>
+<li><b>分享邀請：</b>手機 App 聊天畫面右上角 Invite 按鈕（iOS 是禮物圖示），打開分享頁傳給朋友。</li>
+<li><b>兌換推薦碼：</b>App 到 <b>Settings &gt; Redeem token</b>，輸入朋友的邀請碼。</li>
+<li><b>注意時間：</b>加入 Muse 後 <b>48 小時內</b>才能兌換。</li>
+</ol>
+<p class="note">打開連結不等於兌換成功，要看畫面顯示的結果；獎勵內容以邀請畫面寫的為準。</p>
+<p><b>實作：</b>兩人一組互傳邀請，檢查自己還有沒有 Redeem token 入口。</p>
+</div><div class="phone"><div class="screen">
+<h3 style="margin-top:0">手機操作示意</h3>
+<div class="bubble ai">聊天畫面右上角<br><b>🎁 Invite</b> → 分享邀請</div>
+<div class="bubble me">Settings<br><b>&gt; Redeem token</b></div>
+<div class="bubble ai">輸入邀請碼 → 確認<br>48 小時內兌換</div>
+</div></div></div></div></section>
+
+<section class="slide"><div class="card">
+<div class="kicker">第一節實作</div><h2>提示詞四要素</h2>
+<p><span class="pill">角色</span><span class="pill">任務</span><span class="pill">背景</span><span class="pill">格式</span></p>
+<div class="prompt"><p>你是一位課程助教，請幫我寫一則課程通知：12月18日上午9點到12點，桃園航空城聯合服務中心，Muse AI 手機實作課，請學員帶手機並充飽電。用條列式，150字以內。</p><button class="copy">一鍵複製提示詞</button></div>
+<div class="prompt"><p>我上傳一張照片，請先描述照片內容，再幫我寫成一段適合發到 LINE 群的文案，語氣溫馨，100字以內。</p><button class="copy">一鍵複製提示詞</button></div>
+<p><b>實作：</b>複製一則提示詞，改成自己的內容，送給 Muse，再比較改寫前後的差別。</p>
+</div></section>
+
+<section class="slide"><div class="card"><div class="grid"><div>
+<div class="kicker">第二節示範</div><h2>Agent 實例：訂小籠包</h2>
+<div class="prompt"><p>我想吃小籠包，幫我訂餐送過來，送到我的地址，找評價高、距離近的，先給我看店家、品項和總金額，確認後再訂。</p><button class="copy">一鍵複製提示詞</button></div>
+<ol>
+<li>找店家、比評價和距離</li>
+<li>確認能不能外送到地址</li>
+<li>放進購物車、算總金額</li>
+<li><b>付款前停下來，先問你確認</b></li>
+</ol>
+<p class="note">安全三件事：金額和地址先確認；不要把密碼、卡號打在聊天裡；隨時可以說「請結束」叫它停。</p>
+</div><div class="phone"><div class="screen">
+<h3 style="margin-top:0">手機對話示意</h3>
+<div class="bubble me">我想吃小籠包，幫我訂餐送過來…</div>
+<div class="bubble ai">找到 3 家評價高的店，先給你看距離、品項和總金額。</div>
+<div class="bubble ai">確認要訂這一家嗎？付款前我會再問你。</div>
+</div></div></div></div></section>
+
+<section class="slide"><div class="card">
+<div class="kicker">第二節實作</div><h2>工作與生活應用</h2>
+<h3>工作</h3>
+<div class="prompt"><p>幫我整理 Gmail 裡這週重要的信，依緊急程度條列，每封用一句話說明要我做什麼。</p><button class="copy">一鍵複製提示詞</button></div>
+<div class="prompt"><p>根據這份課程表，幫我改寫成 Muse AI 課程，學員只用手機，以實作為主軸，維持原來表格格式。</p><button class="copy">一鍵複製提示詞</button></div>
+<h3>生活</h3>
+<div class="prompt"><p>請每天台股開盤前十分鐘，給我最新股市資料的整理。</p><button class="copy">一鍵複製提示詞</button></div>
+<div class="prompt"><p>幫我查下週六去北海道千歲的機票，哪一間最便宜、多少錢？先不要訂，給我比較就好。</p><button class="copy">一鍵複製提示詞</button></div>
+</div></section>
+
+<section class="slide"><div class="card">
+<div class="kicker">第三節</div><h2>影片生成：四步驟</h2>
+<div class="steps">
+<div class="step"><b>1. 一句故事</b><p>先想好主角、場景、結尾。</p></div>
+<div class="step"><b>2. 做分鏡</b><p>請 Muse 把故事拆成畫面和台詞。</p></div>
+<div class="step"><b>3. 生成影片</b><p>15–30 秒，真人寫實、台灣口語。</p></div>
+<div class="step"><b>4. 下載分享</b><p>存到手機，分享到 LINE／社群。</p></div>
+</div>
+<div class="prompt"><p>幫我做一支30秒真人寫實影片：去台灣魚市場買鮭魚跟老闆殺價，台詞用台灣口語，先給我分鏡，再生成影片。</p><button class="copy">一鍵複製提示詞</button></div>
+<div class="prompt"><p>根據我上傳的教學相片，把男主角換成我，音樂保持一樣，生成30秒影片。</p><button class="copy">一鍵複製提示詞</button></div>
+<p class="muted">限制：一次一支最長約 30 秒，長一點的要分段生成再接起來。</p>
+</div></section>
+
+<section class="slide"><div class="card"><div class="grid"><div>
+<div class="kicker">第三節實作</div><h2>完成你的作品</h2>
+<ul>
+<li>選一個主題：自我介紹、工作宣傳、生活小故事</li>
+<li>用手機完成一支 15–30 秒影片</li>
+<li>下載存到手機，準備分享</li>
+</ul>
+<p class="note">卡住時先改指令再試一次：主角是誰、在哪裡、做什麼、怎麼結束，寫清楚一點。</p>
+</div><div><img class="photo" src="https://lawvin123456.github.io/meta-muse-mobile/assets/img/s21-share.jpg" alt="學員舉手分享"><div class="caption">AI 生成示意照片</div></div></div></div></section>
+
+<section class="slide"><div class="card"><div class="grid"><div>
+<div class="kicker">結尾</div><h2>今天帶走三件事</h2>
+<ol>
+<li><b>交代任務</b>，不是只問問題</li>
+<li><b>確認後再付款</b>，密碼卡號不進聊天</li>
+<li><b>用手機做影片</b>，一句話開始</li>
+</ol>
+<p><b>回家作業：</b>用 Muse 完成一件工作或生活的事，下次分享。</p>
+<p class="muted">謝謝大家｜林文彬老師<br>剪輯小學堂</p>
+</div><div><img class="photo" src="https://lawvin123456.github.io/meta-muse-mobile/assets/img/s22-clap.jpg" alt="課程結束學員鼓掌"><div class="caption">AI 生成示意照片，非講師本人</div></div></div></div></section>
+
+</main>
+<nav>
+<button id="prev">← 上一頁</button>
+<div class="dots" id="dots"></div>
+<button id="next" class="primary">下一頁 →</button>
+</nav>
+</div>
+<script>
+const slides=[...document.querySelectorAll('.slide')];
+const dots=document.getElementById('dots');
+let i=Math.min(Math.max(parseInt(location.hash.slice(1))||1,1),slides.length)-1;
+slides.forEach((_,n)=>{const d=document.createElement('button');d.className='dot';d.setAttribute('aria-label','第'+(n+1)+'頁');d.onclick=()=>go(n);dots.appendChild(d)});
+function go(n){i=Math.min(Math.max(n,0),slides.length-1);slides.forEach((s,k)=>s.classList.toggle('active',k===i));[...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i));document.getElementById('counter').textContent=(i+1)+' / '+slides.length;document.getElementById('bar').style.width=((i+1)/slides.length*100)+'%';document.getElementById('prev').disabled=i===0;document.getElementById('next').disabled=i===slides.length-1;history.replaceState(null,'','#'+(i+1));slides[i].scrollTop=0}
+document.getElementById('prev').onclick=()=>go(i-1);
+document.getElementById('next').onclick=()=>go(i+1);
+addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key===' ')go(i+1);if(e.key==='ArrowLeft')go(i-1)});
+let x=null;
+addEventListener('touchstart',e=>x=e.touches[0].clientX,{passive:true});
+addEventListener('touchend',e=>{if(x===null)return;const dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>55)go(i+(dx<0?1:-1));x=null},{passive:true});
+document.querySelectorAll('.copy').forEach(btn=>btn.addEventListener('click',async()=>{
+  const text=btn.parentElement.querySelector('p').innerText.trim();
+  try{await navigator.clipboard.writeText(text)}catch(e){
+    const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();
+  }
+  const old=btn.textContent;btn.textContent='已複製 ✓';setTimeout(()=>btn.textContent=old,1600);
+}));
+go(i);
+</script>
+</body>
+</html>
